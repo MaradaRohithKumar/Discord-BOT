@@ -1,0 +1,22 @@
+{
+  "name": "discord-bot-yt",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "bot": "node index.js",
+    "server": "node server.js",
+    "start": "concurrently \"npm run bot\" \"npm run server\""
+  },
+  "dependencies": {
+    "concurrently": "^10.0.3",
+    "discord.js": "^14.26.4",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.7.0",
+    "shortid": "^2.2.17"
+  }
+}
